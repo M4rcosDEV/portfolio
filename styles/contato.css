@@ -1,0 +1,162 @@
+.contato {
+    max-width: 950px;
+    margin: 55px auto;
+    padding: 25px 24px 60px;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.contato-links {
+    display: grid;
+    gap: 10px;
+}
+
+.contato-links h1 {
+    margin-bottom: 10px;
+    color: #2454d6;
+    font-size: 24px;
+}
+
+.contato-links a {
+    padding: 14px;
+    color: #1f2933;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid #cbd5e1;
+    text-decoration: none;
+}
+
+.contato-links a:hover {
+    border-color: #2454d6;
+}
+
+.contato-icone {
+    width: 44px;
+    height: 44px;
+    color: #2454d6;
+    display: grid;
+    place-items: center;
+    background: rgba(36, 84, 214, 0.1);
+    font-weight: 700;
+}
+
+.contato-links strong,
+.contato-links small {
+    display: block;
+}
+
+.contato-links small {
+    margin-top: 5px;
+    color: #667085;
+    overflow-wrap: anywhere;
+}
+
+.formulario-contato {
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid #cbd5e1;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-contato label {
+    margin-bottom: 7px;
+    display: block;
+    font-weight: 600;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+    width: 100%;
+    padding: 14px;
+    color: #1f2933;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.campo-mensagem {
+    grid-column: 1 / -1;
+}
+
+.formulario-contato textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.formulario-contato input:focus,
+.formulario-contato textarea:focus {
+    border-color: #2454d6;
+    outline: 2px solid rgba(36, 84, 214, 0.15);
+}
+
+.formulario-contato button {
+    width: 190px;
+    padding: 14px;
+    color: #ffffff;
+    background: #2454d6;
+    border: 0;
+    border-radius: 4px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.formulario-contato button:hover {
+    background: #1d45b4;
+}
+
+.formulario-contato button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.formulario-status {
+    min-height: 24px;
+    align-self: center;
+    color: #16794a;
+    font-weight: 600;
+}
+
+.formulario-erro {
+    font-size: 14px;
+    color: #b91c1c;
+}
+@media (max-width: 700px) {
+    .contato {
+        margin: 25px auto;
+        padding: 25px 20px 60px;
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-links {
+        margin-top: 8px;
+    }
+
+    .campo-mensagem {
+        grid-column: auto;
+    }
+
+    .formulario-contato button {
+        width: 100%;
+    }
+
+    .formulario-contato {
+        padding: 20px;
+    }
+}

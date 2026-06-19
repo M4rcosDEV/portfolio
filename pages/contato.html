@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcos Vinicius - Contato</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/contato.css">
+    <script src="../script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Sobre mim</a></li>
+            <li><a href="portifolio.html">Portfólio</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="contato">
+        <form class="formulario-contato" id="formulario-contato" novalidate>
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@gmail.com" required>
+            </div>
+
+            <div class="campo campo-mensagem">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+            </div>
+
+            <span class="formulario-erro" id="formulario-erro"></span>
+
+            <button type="submit">Enviar mensagem</button>
+            <p class="formulario-status" id="formulario-status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contato-links">
+            <h1>Contatos</h1>
+
+            <a href="mailto:marcosvinicius01@proton.me">
+                <span class="contato-icone">@</span>
+                <span>
+                    <strong>E-mail</strong>
+                    <small>marcosvinicius01@proton.me</small>
+                </span>
+            </a>
+
+            <a href="https://github.com/M4rcosDEV" target="_blank" rel="noopener noreferrer">
+                <span class="contato-icone">GH</span>
+                <span>
+                    <strong>GitHub</strong>
+                    <small>github.com/M4rcosDEV</small>
+                </span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/marcos-vin%C3%ADcius-0b141b218/" target="_blank" rel="noopener noreferrer">
+                <span class="contato-icone">in</span>
+                <span>
+                    <strong>LinkedIn</strong>
+                    <small>Marcos Vinícius</small>
+                </span>
+            </a>
+        </aside>
+    </main>
+</body>
+</html>
